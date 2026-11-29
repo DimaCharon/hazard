@@ -1,0 +1,207 @@
+{
+  "hazard/tone_cell": {
+    "file": "hazard/tone_cell.wav",
+    "baseHz": 678.46,
+    "loopStart": 0,
+    "loopEnd": 0.023583,
+    "dur": 0.023583,
+    "source": "real:man_ref.mp3 (678.5Hz compression driver)"
+  },
+  "hazard/wail": {
+    "file": "hazard/wail.wav",
+    "loopStart": 0,
+    "loopEnd": 2.698,
+    "dur": 2.698,
+    "fMin": 640,
+    "fMax": 1560,
+    "cycle": 2.698,
+    "source": "real:street_hazard_wail (real compression driver sweep)"
+  },
+  "hazard/yelp": {
+    "file": "hazard/yelp.wav",
+    "loopStart": 0,
+    "loopEnd": 1.261,
+    "dur": 1.261,
+    "fMin": 645,
+    "fMax": 1747,
+    "cycle": 0.315,
+    "source": "real:hazard_yelp_warmed"
+  },
+  "hazard/phaser": {
+    "file": "hazard/phaser.wav",
+    "loopStart": 0,
+    "loopEnd": 0.461859,
+    "dur": 0.461859,
+    "fMin": 800,
+    "fMax": 1560,
+    "cycle": 0.055,
+    "source": "real:phaser.wav"
+  },
+  "hazard/hilo": {
+    "file": "hazard/hilo.wav",
+    "loopStart": 0,
+    "loopEnd": 1,
+    "dur": 1,
+    "fMin": 676,
+    "fMax": 900,
+    "cycle": 1,
+    "isHilo": true,
+    "source": "real:tone_cell_driver_two_tone_hilo"
+  },
+  "hazard/wolf": {
+    "file": "hazard/wolf.wav",
+    "dur": 2.675,
+    "fMin": 420,
+    "fMax": 920,
+    "cycle": 2.675,
+    "source": "real:wolf.wav"
+  },
+  "hazard/horn": {
+    "file": "hazard/horn.wav",
+    "loopStart": 0.111429,
+    "loopEnd": 0.241043,
+    "dur": 0.313741,
+    "fMin": 870,
+    "fMax": 870,
+    "cycle": 1,
+    "source": "real:horn.wav"
+  },
+  "hazard/switch_click": {
+    "file": "hazard/switch_click.wav",
+    "dur": 0.012
+  },
+  "alpan/tone_cell": {
+    "file": "alpan/tone_cell.wav",
+    "baseHz": 551.25,
+    "loopStart": 0,
+    "loopEnd": 0.021769,
+    "dur": 0.021769,
+    "source": "real:mp3_5c5d5f45_driver_cell"
+  },
+  "alpan/wail": {
+    "file": "alpan/wail.wav",
+    "loopStart": 0,
+    "loopEnd": 2.01,
+    "dur": 2.01,
+    "fMin": 540,
+    "fMax": 1525,
+    "cycle": 2.01,
+    "source": "real:mp3_5c5d5f45_wail"
+  },
+  "alpan/yelp": {
+    "file": "alpan/yelp.wav",
+    "loopStart": 0,
+    "loopEnd": 1.315,
+    "dur": 1.315,
+    "fMin": 455,
+    "fMax": 805,
+    "cycle": 0.45,
+    "source": "real:mp3_5c5d5f45_yelp"
+  },
+  "alpan/hilo": {
+    "file": "alpan/hilo.wav",
+    "loopStart": 0,
+    "loopEnd": 0.88,
+    "dur": 0.88,
+    "fMin": 565,
+    "fMax": 775,
+    "cycle": 0.88,
+    "isHilo": true,
+    "source": "real:mp3_5c5d5f45_cell_hilo"
+  },
+  "alpan/phaser": {
+    "file": "alpan/phaser.wav",
+    "loopStart": 0,
+    "loopEnd": 0.935,
+    "dur": 0.935,
+    "fMin": 915,
+    "fMax": 1190,
+    "cycle": 0.19,
+    "source": "real:mp3_5c5d5f45_pulsar"
+  },
+  "alpan/horn": {
+    "file": "alpan/horn.wav",
+    "loopStart": 0.07,
+    "loopEnd": 0.295,
+    "dur": 0.305,
+    "fMin": 690,
+    "fMax": 690,
+    "cycle": 1,
+    "source": "real:mp3_5c5d5f45_horn"
+  },
+  "alpan/wolf": {
+    "file": "alpan/wolf.wav",
+    "dur": 2.2,
+    "fMin": 395,
+    "fMax": 920,
+    "cycle": 2.2,
+    "source": "real:mp3_5c5d5f45_cell_wolf"
+  },
+  "k13/tone_cell": {
+    "file": "k13/tone_cell.wav",
+    "baseHz": 1102.5,
+    "loopStart": 0,
+    "loopEnd": 0.014512,
+    "dur": 0.014512,
+    "source": "real:k13_warm_driver_cell"
+  },
+  "k13/wail": {
+    "file": "k13/wail.wav",
+    "loopStart": 0,
+    "loopEnd": 3.28,
+    "dur": 3.28,
+    "fMin": 690,
+    "fMax": 1480,
+    "cycle": 3.28,
+    "source": "real:k13_warm_wail"
+  },
+  "k13/yelp": {
+    "file": "k13/yelp.wav",
+    "loopStart": 0,
+    "loopEnd": 0.89,
+    "dur": 0.89,
+    "fMin": 700,
+    "fMax": 1540,
+    "cycle": 0.3,
+    "source": "real:k13_warm_yelp"
+  },
+  "k13/hilo": {
+    "file": "k13/hilo.wav",
+    "loopStart": 0,
+    "loopEnd": 0.92,
+    "dur": 0.92,
+    "fMin": 750,
+    "fMax": 1100,
+    "cycle": 0.92,
+    "isHilo": true,
+    "source": "real:k13_warm_hilo"
+  },
+  "k13/pulsar": {
+    "file": "k13/pulsar.wav",
+    "loopStart": 0,
+    "loopEnd": 0.5688,
+    "dur": 0.5688,
+    "fMin": 1650,
+    "fMax": 1750,
+    "cycle": 0.142,
+    "source": "real:video2_k13_pulsar_warm"
+  },
+  "k13/horn": {
+    "file": "k13/horn.wav",
+    "loopStart": 0.02633,
+    "loopEnd": 0.195,
+    "dur": 0.1999,
+    "fMin": 925,
+    "fMax": 925,
+    "cycle": 1,
+    "source": "real:k13_horn_clean"
+  },
+  "k13/short": {
+    "file": "k13/short.wav",
+    "dur": 0.52,
+    "fMin": 610,
+    "fMax": 1450,
+    "cycle": 0.52,
+    "source": "real:k13_short_long_wiu"
+  }
+}
